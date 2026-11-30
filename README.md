@@ -18,6 +18,8 @@ git clone git@github.com:melaanya/claude-kit.git ~/claude-kit
 
 `install.sh` symlinks `claude.md` to `~/.claude/CLAUDE.md` and each skill into
 `~/.claude/skills/`. Edits in the repo apply right away.
+A real `~/.claude/CLAUDE.md` is moved to `CLAUDE.md.bak.<timestamp>` first.
+The script is safe to run again after you add a skill.
 
 ## Skills
 
