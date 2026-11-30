@@ -26,3 +26,4 @@ git clone git@github.com:melaanya/claude-kit.git ~/claude-kit
 | threshold-selection | tuning score thresholds from a grid search |
 | model-comparison | checking that a new model is really better |
 | count-gap-analysis | model counts differ from field ground truth |
+| pr-hygiene | a branch is done and needs checks before the PR |
