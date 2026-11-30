@@ -12,6 +12,8 @@ Ask before larger changes.
 
 - Fetch the remote first. Never compare against a stale local ref.
 - If the branch is behind the main branch, rebase onto it. Do not merge.
+- If the branch is already on the remote, ask before you rebase. A rebase
+  means a force-push later, and others can have the branch.
 - Check the diff for one topic. If it holds unrelated changes, list them and
   suggest a separate PR for them.
 

@@ -6,13 +6,14 @@ repo_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 claude_dir="${HOME}/.claude"
 mkdir -p "${claude_dir}/skills"
 
-# Do not replace a real CLAUDE.md file.
+# Move a real CLAUDE.md file to a backup before the link.
 if [[ -e "${claude_dir}/CLAUDE.md" && ! -L "${claude_dir}/CLAUDE.md" ]]; then
-  echo "skip: ${claude_dir}/CLAUDE.md is a real file, merge it by hand"
-else
-  ln -sfn "${repo_dir}/claude.md" "${claude_dir}/CLAUDE.md"
-  echo "linked CLAUDE.md"
+  backup="${claude_dir}/CLAUDE.md.bak.$(date +%Y%m%d%H%M%S)"
+  mv "${claude_dir}/CLAUDE.md" "${backup}"
+  echo "moved old CLAUDE.md to ${backup}"
 fi
+ln -sfn "${repo_dir}/claude.md" "${claude_dir}/CLAUDE.md"
+echo "linked CLAUDE.md"
 
 for skill_dir in "${repo_dir}"/skills/*/; do
   skill_name="$(basename "${skill_dir}")"

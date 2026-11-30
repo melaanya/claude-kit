@@ -16,14 +16,21 @@ These rules apply in every project. A project CLAUDE.md can add to them.
 - To update a branch with the main branch, rebase onto it. Do not merge.
 - Every version bump also gets a CHANGELOG entry in the same change.
 
+## Code (all languages)
+
+- Reuse what exists. Before you write a new helper, class or module, check
+  whether the repo already has one that does the job.
+- Keep comments short: one line, one point. Do not restate the code. Do not
+  explain background that belongs in a commit message or PR description.
+- Write comments in ASD-STE100 Simplified Technical English (short sentences,
+  one main clause, present tense, active voice, no jargon or idioms).
+
 ## Python style
 
 - No one-letter or shortened names in loops, comprehensions or `with` blocks.
   Write `point`, `reference`, `csv_file`, not `p`, `r`, `f`.
   Do not rename old short names in lines you do not otherwise touch.
 - Never write `|=`. Use `set.update()` for sets and `x = x | y` for other values.
-- Keep comments short: one line, one point. Write them in ASD-STE100 Simplified
-  Technical English (short sentences, present tense, active voice).
 
 ## Tests
 
