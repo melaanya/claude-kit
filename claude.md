@@ -13,6 +13,7 @@ These rules apply in every project. A project CLAUDE.md can add to them.
 
 - Never commit, push or open a PR yourself. Stop at a staged diff and let me check it.
 - When I ask for a commit, I am the only author. No `Co-Authored-By` trailer.
+- Never add a "🤖 Generated with [Claude Code]" line to a PR description.
 - To update a branch with the main branch, rebase onto it. Do not merge.
 - Every version bump also gets a CHANGELOG entry in the same change.
 
